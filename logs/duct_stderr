@@ -1,0 +1,37 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-18 13:09:16,543 [    INFO] Validating 6 files
+2026-12-18 13:09:24,085 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:24,112 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:24,112 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:24,114 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:24,116 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:24,123 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:09:25,201 [    INFO] [1/6] sub-R2302/sub-R2302_ses-202308090.nwb: 1 issue
+2026-12-18 13:09:25,357 [    INFO] [2/6] sub-R2322/sub-R2322_ses-202310200.nwb: 1 issue
+2026-12-18 13:09:25,437 [    INFO] [3/6] sub-R2321/sub-R2321_ses-202310310.nwb: 2 issues
+2026-12-18 13:09:25,729 [    INFO] [4/6] sub-R2313/sub-R2313_ses-202311170.nwb: 1 issue
+2026-12-18 13:09:26,228 [    INFO] [5/6] sub-R2307/sub-R2307_ses-202310040.nwb: 1 issue
+2026-12-18 13:09:26,970 [    INFO] [6/6] sub-R2227/sub-R2227_ses-202212210.nwb: 1 issue
+2026-12-18 13:09:27,609 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 13
+By severity:
+  ERROR: 1
+  WARNING: 6
+  INFO: 6
+By validator:
+  nwbinspector: 7
+  dandi: 6
+By standard:
+  N/A: 7
+  DANDI-LAYOUT: 6
+2026-12-18 13:09:27,610 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.09.14Z-3892.log
+2026-12-18 13:09:28,152 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.09.28Z-6667.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
